@@ -8,6 +8,10 @@ category:
 permalink: /linkylove.discovery-11-29-26/
 slug: linkylove.discovery-11-29-26
 summary:
+comments:
+  host: mastodon.social
+  username: joejenett
+  id: 117700891449268700
 ---
 <p>
 	<span class="gray-90">😎</span> Started out using <a href="https://adamledoux.net/blog/posts/2024-12-21-i-made-a-bookmarklet-for-visiting-random-88x31-website-buttons-.html">adam le doux’s randomizer</a> on <a href="https://bulltown.joejenett.com/">bulltown’s homepage</a>, thankfully ended up at the first site on the list:
