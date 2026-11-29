@@ -55,7 +55,7 @@ comments:
 	</li>
 	<li>
 		<a href="https://shenaniganery.neocities.org/">𖤓 Shenaniganery 𖤓</a><br>
-			<span class="gray-90">😎</span> “There are external links here!”			
+			<span class="gray-90">😎</span> “There are external links here!” (but not <em>linkylove</em> material)			
 	</li>
 </ul>
 <p><a aria-hidden="true" tabindex="-1" href="https://brid.gy/publish/mastodon"></a></p>
