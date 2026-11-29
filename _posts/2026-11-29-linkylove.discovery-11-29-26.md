@@ -50,7 +50,7 @@ comments:
 			<span class="gray-90">😎</span> as with all personal homepages, a work in progress			
 	</li>
 	<li>
-		<a href="https://aecorsilva.neocities.org/">i went to the bottom of the ocean and everybody knew you</a><br>
+		<a href="https://aecorsilva.neocities.org/">i went to the bottom of the ocean and everybody knew you</a> <span title="led to link shown below">&#8594;</span><br>
 			<span class="gray-90">😎</span> what’s not to like about a blue-green ocean theme!			
 	</li>
 	<li>
