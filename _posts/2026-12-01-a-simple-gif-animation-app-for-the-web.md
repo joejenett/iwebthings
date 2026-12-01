@@ -10,6 +10,10 @@ category:
 permalink: /a-simple-gif-animation-app-for-the-web/
 slug: a-simple-gif-animation-app-for-the-web
 summary:
+comments:
+  host: mastodon.social
+  username: joejenett
+  id: 117712796334983016
 ---
 <p>
 	<a href="https://www.fliiipbook.com/">FliiipBook</a><br>
