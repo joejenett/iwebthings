@@ -9,6 +9,10 @@ category:
 permalink: /beyond-the-known/
 slug: beyond-the-known
 summary: a new search engine
+comments:
+  host: mastodon.social
+  username: joejenett
+  id: 117734158849062464
 ---
 <p>
 	<a href="https://onetox.org/">OneToX</a> <small>(alpha)</small><br>
