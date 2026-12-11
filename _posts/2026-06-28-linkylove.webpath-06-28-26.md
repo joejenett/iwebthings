@@ -15,7 +15,7 @@ comments:
 ---
 <ul class="linkylove">
 	<li>
-		<a title="sthefanny a.k.a sbefy a.k.a stheb a.k.a befy" href="https://cyberstheb.neocities.org/">cyberstheb</a> <span class="via va-m mtminus-1">&#8678;</span> <a class="pbuser mtminus-6" title="source" href="https://prismatic.pink/">prismatic pink</a> <span title="led to link shown below">&#8594;</span>
+		<a title="sthefanny a.k.a sbefy a.k.a stheb a.k.a befy" href="https://cyberstheb.neocities.org/">cyberstheb</a>  <span title="led to link shown below">&#8594;</span>
 	</li>
 	<li class="mtminus-6">
 		<a title="berbardo" href="https://berbardo.com/">berbardo’s webpage</a> <span title="led to link shown below">&#8594;</span>
