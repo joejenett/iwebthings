@@ -9,6 +9,10 @@ category:
 permalink: /some-bad-news/
 slug: some-bad-news
 summary:
+comments:
+  host: mastodon.social
+  username: joejenett
+  id: 117785805155754231
 ---
 <p>
 	<a href="https://kuber.studio/cookie/">I didn't set a cookie.</a>
